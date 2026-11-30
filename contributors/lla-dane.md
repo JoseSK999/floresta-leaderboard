@@ -1,7 +1,7 @@
 # @lla-dane impact report
 
 - Repository: [`getfloresta/Floresta`](https://github.com/getfloresta/Floresta)
-- Generated: 2026-11-29
+- Generated: 2026-11-30
 
 ## Summary
 
