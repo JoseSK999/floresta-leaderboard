@@ -1,7 +1,7 @@
 # @moisesPompilio impact report
 
 - Repository: [`getfloresta/Floresta`](https://github.com/getfloresta/Floresta)
-- Generated: 2026-11-30
+- Generated: 2026-12-01
 
 ## Summary
 
@@ -19,6 +19,16 @@ Ordered newest first by PR number.
 
 | # | Status | Relation | PR | Created | Closed / merged |
 |---:|---|---|---|---|---|
+| 1534 | 🟢 open | ✍️ author | [#1534 — chore(contrib): add a cargo-llvm-cov feature-matrix script](https://github.com/getfloresta/Floresta/pull/1534) | 2026-11-30 |  |
+| 1533 | 🟢 open | ✍️ author | [#1533 — chore(contrib): add a cargo-mutants feature-matrix script](https://github.com/getfloresta/Floresta/pull/1533) | 2026-11-30 |  |
+| 1532 | 📝 draft | ✍️ author | [#1532 — test(watch-only): expand wallet API and error-path coverage](https://github.com/getfloresta/Floresta/pull/1532) | 2026-11-30 |  |
+| 1531 | 📝 draft | ✍️ author | [#1531 — test(watch-only): cover transaction caching flows and fix edge-case panics](https://github.com/getfloresta/Floresta/pull/1531) | 2026-11-30 |  |
+| 1530 | 🟢 open | ✍️ author | [#1530 — test(wallet): split the AddressCache tests and cover each query](https://github.com/getfloresta/Floresta/pull/1530) | 2026-11-30 |  |
+| 1529 | 📝 draft | ✍️ author | [#1529 — test(watch-only): add MemoryDatabase contract and error handling coverage](https://github.com/getfloresta/Floresta/pull/1529) | 2026-11-30 |  |
+| 1528 | 🟢 open | ✍️ author | [#1528 — test(watch-only): expand database contract and persistence coverage](https://github.com/getfloresta/Floresta/pull/1528) | 2026-11-30 |  |
+| 1527 | 🟢 open | ✍️ author | [#1527 — test(watch-only): improve merkle proof mutation coveragea](https://github.com/getfloresta/Floresta/pull/1527) | 2026-11-30 |  |
+| 1526 | 🟢 open | ✍️ author | [#1526 — test(watch-only): expand descriptor parsing and derivation coverage](https://github.com/getfloresta/Floresta/pull/1526) | 2026-11-30 |  |
+| 1525 | 🟢 open | ✍️ author | [#1525 — fix(watch-only): handle short SLIP-132 key payloads safely](https://github.com/getfloresta/Floresta/pull/1525) | 2026-11-30 |  |
 | 1510 | ✅ merged | ✍️ author | [#1510 — chore(deps): replace unmaintained chrono with jiff](https://github.com/getfloresta/Floresta/pull/1510) | 2026-11-23 | 2026-11-24 |
 | 1504 | ✅ merged | 👀 reviewed | [#1504 — bump crates version for release 0.10.0](https://github.com/getfloresta/Floresta/pull/1504) | 2026-11-23 | 2026-11-23 |
 | 1496 | ✅ merged | 👀 reviewed | [#1496 — fix(rpc)!: align current getpeerinfo fields with Core](https://github.com/getfloresta/Floresta/pull/1496) | 2026-11-22 | 2026-11-27 |
