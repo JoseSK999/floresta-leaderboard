@@ -1,13 +1,13 @@
 # @psg-19 impact report
 
 - Repository: [`getfloresta/Floresta`](https://github.com/getfloresta/Floresta)
-- Generated: 2026-12-01
+- Generated: 2026-12-03
 
 ## Summary
 
 | Metric | Count |
 |---|---:|
-| ✅ Project merged PRs | 804 |
+| ✅ Project merged PRs | 807 |
 | 🎯 Merged PRs with my impact | 1 |
 | 🔥 [Current impact streak](#all-merged-prs) | **0** |
 
@@ -29,6 +29,9 @@ Ordered newest merged first, because this is the order used for the streak.
 
 | Merged | # | My attention? | Relation | PR |
 |---|---:|---|---|---|
+| 2026-12-02 | 1535 | — no | — | [#1535 — feat(rpc): add version to getpeerinfo](https://github.com/getfloresta/Floresta/pull/1535) |
+| 2026-12-02 | 1327 | — no | — | [#1327 — fix(chain): drop the assumeutreexo assumption when a reorg makes it wrong](https://github.com/getfloresta/Floresta/pull/1327) |
+| 2026-12-02 | 1365 | — no | — | [#1365 — perf(tests): reduce sleep time](https://github.com/getfloresta/Floresta/pull/1365) |
 | 2026-11-27 | 1496 | — no | — | [#1496 — fix(rpc)!: align current getpeerinfo fields with Core](https://github.com/getfloresta/Floresta/pull/1496) |
 | 2026-11-25 | 1501 | — no | — | [#1501 — feat(chain): build floresta-chain for no_std targets](https://github.com/getfloresta/Floresta/pull/1501) |
 | 2026-11-24 | 1510 | — no | — | [#1510 — chore(deps): replace unmaintained chrono with jiff](https://github.com/getfloresta/Floresta/pull/1510) |
