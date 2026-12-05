@@ -1,15 +1,15 @@
 # @Davidson-Souza impact report
 
 - Repository: [`getfloresta/Floresta`](https://github.com/getfloresta/Floresta)
-- Generated: 2026-12-04
+- Generated: 2026-12-05
 
 ## Summary
 
 | Metric | Count |
 |---|---:|
-| ✅ Project merged PRs | 807 |
+| ✅ Project merged PRs | 808 |
 | 🎯 Merged PRs with my impact | 703 |
-| 🔥 [Current impact streak](#all-merged-prs) | **17** |
+| 🔥 [Current impact streak](#all-merged-prs) | **0** |
 
 > Streak definition: starting from the newest merged PR, count consecutive merged PRs that were authored or reviewed by me. The streak stops at the first merged PR without my impact.
 
@@ -804,6 +804,7 @@ Ordered newest merged first, because this is the order used for the streak.
 
 | Merged | # | My attention? | Relation | PR |
 |---|---:|---|---|---|
+| 2026-12-04 | 1069 | — no | — | [#1069 — feat(metrics): add a sample grafana dashboard](https://github.com/getfloresta/Floresta/pull/1069) |
 | 2026-12-02 | 1535 | ✅ yes | 👀 reviewed | [#1535 — feat(rpc): add version to getpeerinfo](https://github.com/getfloresta/Floresta/pull/1535) |
 | 2026-12-02 | 1327 | ✅ yes | 👀 reviewed | [#1327 — fix(chain): drop the assumeutreexo assumption when a reorg makes it wrong](https://github.com/getfloresta/Floresta/pull/1327) |
 | 2026-12-02 | 1365 | ✅ yes | 👀 reviewed | [#1365 — perf(tests): reduce sleep time](https://github.com/getfloresta/Floresta/pull/1365) |

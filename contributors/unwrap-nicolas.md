@@ -1,15 +1,15 @@
 # @unwrap-nicolas impact report
 
 - Repository: [`getfloresta/Floresta`](https://github.com/getfloresta/Floresta)
-- Generated: 2026-12-04
+- Generated: 2026-12-05
 
 ## Summary
 
 | Metric | Count |
 |---|---:|
-| ✅ Project merged PRs | 807 |
-| 🎯 Merged PRs with my impact | 3 |
-| 🔥 [Current impact streak](#all-merged-prs) | **0** |
+| ✅ Project merged PRs | 808 |
+| 🎯 Merged PRs with my impact | 4 |
+| 🔥 [Current impact streak](#all-merged-prs) | **1** |
 
 > Streak definition: starting from the newest merged PR, count consecutive merged PRs that were authored or reviewed by me. The streak stops at the first merged PR without my impact.
 
@@ -20,7 +20,7 @@ Ordered newest first by PR number.
 | # | Status | Relation | PR | Created | Closed / merged |
 |---:|---|---|---|---|---|
 | 1125 | ✅ merged | 👀 reviewed | [#1125 — Add `cargo-audit` CI job](https://github.com/getfloresta/Floresta/pull/1125) | 2026-06-09 | 2026-06-10 |
-| 1069 | 🟢 open | ✍️ author | [#1069 — feat(metrics): add a sample grafana dashboard](https://github.com/getfloresta/Floresta/pull/1069) | 2026-05-17 |  |
+| 1069 | ✅ merged | ✍️ author | [#1069 — feat(metrics): add a sample grafana dashboard](https://github.com/getfloresta/Floresta/pull/1069) | 2026-05-17 | 2026-12-04 |
 | 1027 | ✅ merged | 👀 reviewed | [#1027 — docs(cli): document ping and stop RPCs](https://github.com/getfloresta/Floresta/pull/1027) | 2026-05-05 | 2026-05-21 |
 | 834 | ✅ merged | ✍️ author | [#834 — feat(docker): add data persistence to docker-compose](https://github.com/getfloresta/Floresta/pull/834) | 2026-02-07 | 2026-05-18 |
 | 749 | 📝 draft | ✍️ author | [#749 — metrics: add utreexo_peer_count](https://github.com/getfloresta/Floresta/pull/749) | 2025-12-26 | 2025-12-26 |
@@ -33,6 +33,7 @@ Ordered newest merged first, because this is the order used for the streak.
 
 | Merged | # | My attention? | Relation | PR |
 |---|---:|---|---|---|
+| 2026-12-04 | 1069 | ✅ yes | ✍️ author | [#1069 — feat(metrics): add a sample grafana dashboard](https://github.com/getfloresta/Floresta/pull/1069) |
 | 2026-12-02 | 1535 | — no | — | [#1535 — feat(rpc): add version to getpeerinfo](https://github.com/getfloresta/Floresta/pull/1535) |
 | 2026-12-02 | 1327 | — no | — | [#1327 — fix(chain): drop the assumeutreexo assumption when a reorg makes it wrong](https://github.com/getfloresta/Floresta/pull/1327) |
 | 2026-12-02 | 1365 | — no | — | [#1365 — perf(tests): reduce sleep time](https://github.com/getfloresta/Floresta/pull/1365) |
