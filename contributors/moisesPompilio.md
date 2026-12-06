@@ -1,7 +1,7 @@
 # @moisesPompilio impact report
 
 - Repository: [`getfloresta/Floresta`](https://github.com/getfloresta/Floresta)
-- Generated: 2026-12-05
+- Generated: 2026-12-06
 
 ## Summary
 
@@ -19,6 +19,7 @@ Ordered newest first by PR number.
 
 | # | Status | Relation | PR | Created | Closed / merged |
 |---:|---|---|---|---|---|
+| 1542 | 🟢 open | 👀 reviewed | [#1542 — test(wire): initialize protocol_version in the peer metrics fixture](https://github.com/getfloresta/Floresta/pull/1542) | 2026-12-05 |  |
 | 1534 | 🟢 open | ✍️ author | [#1534 — chore(contrib): add a cargo-llvm-cov feature-matrix script](https://github.com/getfloresta/Floresta/pull/1534) | 2026-11-30 |  |
 | 1533 | 🟢 open | ✍️ author | [#1533 — chore(contrib): add a cargo-mutants feature-matrix script](https://github.com/getfloresta/Floresta/pull/1533) | 2026-11-30 |  |
 | 1532 | 📝 draft | ✍️ author | [#1532 — test(watch-only): expand wallet API and error-path coverage](https://github.com/getfloresta/Floresta/pull/1532) | 2026-11-30 |  |
