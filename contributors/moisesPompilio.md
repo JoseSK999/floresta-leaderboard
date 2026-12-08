@@ -1,15 +1,15 @@
 # @moisesPompilio impact report
 
 - Repository: [`getfloresta/Floresta`](https://github.com/getfloresta/Floresta)
-- Generated: 2026-12-07
+- Generated: 2026-12-08
 
 ## Summary
 
 | Metric | Count |
 |---|---:|
-| ✅ Project merged PRs | 808 |
-| 🎯 Merged PRs with my impact | 154 |
-| 🔥 [Current impact streak](#all-merged-prs) | **0** |
+| ✅ Project merged PRs | 810 |
+| 🎯 Merged PRs with my impact | 156 |
+| 🔥 [Current impact streak](#all-merged-prs) | **2** |
 
 > Streak definition: starting from the newest merged PR, count consecutive merged PRs that were authored or reviewed by me. The streak stops at the first merged PR without my impact.
 
@@ -19,7 +19,8 @@ Ordered newest first by PR number.
 
 | # | Status | Relation | PR | Created | Closed / merged |
 |---:|---|---|---|---|---|
-| 1542 | 🟢 open | 👀 reviewed | [#1542 — test(wire): initialize protocol_version in the peer metrics fixture](https://github.com/getfloresta/Floresta/pull/1542) | 2026-12-05 |  |
+| 1547 | ✅ merged | 👀 reviewed | [#1547 — RUSTSEC-2026-0649 and RUSTSEC-2026-0650](https://github.com/getfloresta/Floresta/pull/1547) | 2026-12-07 | 2026-12-07 |
+| 1542 | ✅ merged | 👀 reviewed | [#1542 — test(wire): initialize protocol_version in the peer metrics fixture](https://github.com/getfloresta/Floresta/pull/1542) | 2026-12-05 | 2026-12-07 |
 | 1534 | 🟢 open | ✍️ author | [#1534 — chore(contrib): add a cargo-llvm-cov feature-matrix script](https://github.com/getfloresta/Floresta/pull/1534) | 2026-11-30 |  |
 | 1533 | 🟢 open | ✍️ author | [#1533 — chore(contrib): add a cargo-mutants feature-matrix script](https://github.com/getfloresta/Floresta/pull/1533) | 2026-11-30 |  |
 | 1532 | 📝 draft | ✍️ author | [#1532 — test(watch-only): expand wallet API and error-path coverage](https://github.com/getfloresta/Floresta/pull/1532) | 2026-11-30 |  |
@@ -73,7 +74,7 @@ Ordered newest first by PR number.
 | 1279 | ✅ merged | ✍️ author | [#1279 — chore(deps): bump the all group with 3 updates](https://github.com/getfloresta/Floresta/pull/1279) | 2026-08-18 | 2026-08-20 |
 | 1275 | ✅ merged | 👀 reviewed | [#1275 — chore(deps): bump the all group with 2 updates](https://github.com/getfloresta/Floresta/pull/1275) | 2026-08-16 | 2026-08-20 |
 | 1274 | ✅ merged | 👀 reviewed | [#1274 — chore(deps): bump the all group with 4 updates](https://github.com/getfloresta/Floresta/pull/1274) | 2026-08-16 | 2026-08-20 |
-| 1271 | 📝 draft | ✍️ author | [#1271 — Reject leaves with future creation height](https://github.com/getfloresta/Floresta/pull/1271) | 2026-08-14 |  |
+| 1271 | 📝 draft | ✍️ author | [#1271 — Reject leaves with future creation height](https://github.com/getfloresta/Floresta/pull/1271) | 2026-08-14 | 2026-12-08 |
 | 1269 | ✅ merged | 👀 reviewed | [#1269 — fix: reject creation_height = 0 on leaf data](https://github.com/getfloresta/Floresta/pull/1269) | 2026-08-13 | 2026-08-26 |
 | 1268 | ✅ merged | 👀 reviewed | [#1268 — fix(wire): keep checking the handshake deadline while a ping is in flight](https://github.com/getfloresta/Floresta/pull/1268) | 2026-08-12 | 2026-09-30 |
 | 1266 | ✅ merged | ✍️ author | [#1266 — Improve unit test coverage for extensions](https://github.com/getfloresta/Floresta/pull/1266) | 2026-08-11 | 2026-09-11 |
@@ -228,6 +229,8 @@ Ordered newest merged first, because this is the order used for the streak.
 
 | Merged | # | My attention? | Relation | PR |
 |---|---:|---|---|---|
+| 2026-12-07 | 1547 | ✅ yes | 👀 reviewed | [#1547 — RUSTSEC-2026-0649 and RUSTSEC-2026-0650](https://github.com/getfloresta/Floresta/pull/1547) |
+| 2026-12-07 | 1542 | ✅ yes | 👀 reviewed | [#1542 — test(wire): initialize protocol_version in the peer metrics fixture](https://github.com/getfloresta/Floresta/pull/1542) |
 | 2026-12-04 | 1069 | — no | — | [#1069 — feat(metrics): add a sample grafana dashboard](https://github.com/getfloresta/Floresta/pull/1069) |
 | 2026-12-02 | 1535 | — no | — | [#1535 — feat(rpc): add version to getpeerinfo](https://github.com/getfloresta/Floresta/pull/1535) |
 | 2026-12-02 | 1327 | ✅ yes | 👀 reviewed | [#1327 — fix(chain): drop the assumeutreexo assumption when a reorg makes it wrong](https://github.com/getfloresta/Floresta/pull/1327) |

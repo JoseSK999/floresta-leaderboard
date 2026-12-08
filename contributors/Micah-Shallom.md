@@ -1,13 +1,13 @@
 # @Micah-Shallom impact report
 
 - Repository: [`getfloresta/Floresta`](https://github.com/getfloresta/Floresta)
-- Generated: 2026-12-07
+- Generated: 2026-12-08
 
 ## Summary
 
 | Metric | Count |
 |---|---:|
-| ✅ Project merged PRs | 808 |
+| ✅ Project merged PRs | 810 |
 | 🎯 Merged PRs with my impact | 31 |
 | 🔥 [Current impact streak](#all-merged-prs) | **0** |
 
@@ -21,12 +21,14 @@ Ordered newest first by PR number.
 |---:|---|---|---|---|---|
 | 1517 | 🟢 open | ✍️ author | [#1517 — test(functional): fix flaky auth slot timing in rpc_auth](https://github.com/getfloresta/Floresta/pull/1517) | 2026-11-26 |  |
 | 1499 | 🟢 open | 👀 reviewed | [#1499 — refactor(domain): move node interface into domain](https://github.com/getfloresta/Floresta/pull/1499) | 2026-11-23 |  |
+| 1497 | 🟢 open | 👀 reviewed | [#1497 — fix(rpc): return validated height in getblockcount](https://github.com/getfloresta/Floresta/pull/1497) | 2026-11-23 |  |
 | 1486 | 🟢 open | ✍️ author | [#1486 — fix(chain): reindex on startup when headers outlive the saved height](https://github.com/getfloresta/Floresta/pull/1486) | 2026-11-19 |  |
 | 1482 | 🟢 open | ✍️ author | [#1482 — fix(rpc): read only the first line of the cookie file](https://github.com/getfloresta/Floresta/pull/1482) | 2026-11-18 |  |
 | 1447 | 🟢 open | ✍️ author | [#1447 — feat(florestad): trim the log file on startup](https://github.com/getfloresta/Floresta/pull/1447) | 2026-10-29 |  |
 | 1404 | ✅ merged | ✍️ author | [#1404 — feat(florestad): log to a file by default](https://github.com/getfloresta/Floresta/pull/1404) | 2026-10-19 | 2026-11-13 |
 | 1382 | ✅ merged | 👀 reviewed | [#1382 — fix(electrum): take in new blocks while clients send requests](https://github.com/getfloresta/Floresta/pull/1382) | 2026-10-10 | 2026-10-22 |
 | 1374 | 🟢 open | 👀 reviewed | [#1374 — fix(wire): drain buffered block filters from the next height](https://github.com/getfloresta/Floresta/pull/1374) | 2026-10-09 |  |
+| 1370 | 🟢 open | 👀 reviewed | [#1370 — fix(electrum): order scripthash history as the protocol defines](https://github.com/getfloresta/Floresta/pull/1370) | 2026-10-09 |  |
 | 1369 | ✅ merged | 👀 reviewed | [#1369 — fix(wallet): derive watch-only addresses past the first 100](https://github.com/getfloresta/Floresta/pull/1369) | 2026-10-09 | 2026-10-27 |
 | 1365 | ✅ merged | 👀 reviewed | [#1365 — perf(tests): reduce sleep time](https://github.com/getfloresta/Floresta/pull/1365) | 2026-10-08 | 2026-12-02 |
 | 1364 | 🟢 open | 👀 reviewed | [#1364 — feat(cli): add --addnode CLI flag to florestad](https://github.com/getfloresta/Floresta/pull/1364) | 2026-10-08 |  |
@@ -87,6 +89,8 @@ Ordered newest merged first, because this is the order used for the streak.
 
 | Merged | # | My attention? | Relation | PR |
 |---|---:|---|---|---|
+| 2026-12-07 | 1547 | — no | — | [#1547 — RUSTSEC-2026-0649 and RUSTSEC-2026-0650](https://github.com/getfloresta/Floresta/pull/1547) |
+| 2026-12-07 | 1542 | — no | — | [#1542 — test(wire): initialize protocol_version in the peer metrics fixture](https://github.com/getfloresta/Floresta/pull/1542) |
 | 2026-12-04 | 1069 | — no | — | [#1069 — feat(metrics): add a sample grafana dashboard](https://github.com/getfloresta/Floresta/pull/1069) |
 | 2026-12-02 | 1535 | — no | — | [#1535 — feat(rpc): add version to getpeerinfo](https://github.com/getfloresta/Floresta/pull/1535) |
 | 2026-12-02 | 1327 | — no | — | [#1327 — fix(chain): drop the assumeutreexo assumption when a reorg makes it wrong](https://github.com/getfloresta/Floresta/pull/1327) |
