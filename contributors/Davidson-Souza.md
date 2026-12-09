@@ -1,7 +1,7 @@
 # @Davidson-Souza impact report
 
 - Repository: [`getfloresta/Floresta`](https://github.com/getfloresta/Floresta)
-- Generated: 2026-12-08
+- Generated: 2026-12-09
 
 ## Summary
 
@@ -19,6 +19,7 @@ Ordered newest first by PR number.
 
 | # | Status | Relation | PR | Created | Closed / merged |
 |---:|---|---|---|---|---|
+| 1543 | 🟢 open | 👀 reviewed | [#1543 — docs: correct the minimum supported Rust version](https://github.com/getfloresta/Floresta/pull/1543) | 2026-12-06 |  |
 | 1542 | ✅ merged | 👀 reviewed | [#1542 — test(wire): initialize protocol_version in the peer metrics fixture](https://github.com/getfloresta/Floresta/pull/1542) | 2026-12-05 | 2026-12-07 |
 | 1535 | ✅ merged | 👀 reviewed | [#1535 — feat(rpc): add version to getpeerinfo](https://github.com/getfloresta/Floresta/pull/1535) | 2026-12-01 | 2026-12-02 |
 | 1510 | ✅ merged | 👀 reviewed | [#1510 — chore(deps): replace unmaintained chrono with jiff](https://github.com/getfloresta/Floresta/pull/1510) | 2026-11-23 | 2026-11-24 |
