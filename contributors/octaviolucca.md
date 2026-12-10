@@ -1,7 +1,7 @@
 # @octaviolucca impact report
 
 - Repository: [`getfloresta/Floresta`](https://github.com/getfloresta/Floresta)
-- Generated: 2026-12-09
+- Generated: 2026-12-10
 
 ## Summary
 
@@ -19,6 +19,7 @@ Ordered newest first by PR number.
 
 | # | Status | Relation | PR | Created | Closed / merged |
 |---:|---|---|---|---|---|
+| 1552 | 🟢 open | ✍️ author | [#1552 — feat(rpc): add network, addrbind and addrlocal to getpeerinfo](https://github.com/getfloresta/Floresta/pull/1552) | 2026-12-09 |  |
 | 1542 | ✅ merged | ✍️ author | [#1542 — test(wire): initialize protocol_version in the peer metrics fixture](https://github.com/getfloresta/Floresta/pull/1542) | 2026-12-05 | 2026-12-07 |
 | 1535 | ✅ merged | ✍️ author | [#1535 — feat(rpc): add version to getpeerinfo](https://github.com/getfloresta/Floresta/pull/1535) | 2026-12-01 | 2026-12-02 |
 | 1496 | ✅ merged | ✍️ author | [#1496 — fix(rpc)!: align current getpeerinfo fields with Core](https://github.com/getfloresta/Floresta/pull/1496) | 2026-11-22 | 2026-11-27 |
