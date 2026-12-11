@@ -1,13 +1,13 @@
 # @psg-19 impact report
 
 - Repository: [`getfloresta/Floresta`](https://github.com/getfloresta/Floresta)
-- Generated: 2026-12-10
+- Generated: 2026-12-11
 
 ## Summary
 
 | Metric | Count |
 |---|---:|
-| ✅ Project merged PRs | 810 |
+| ✅ Project merged PRs | 813 |
 | 🎯 Merged PRs with my impact | 1 |
 | 🔥 [Current impact streak](#all-merged-prs) | **0** |
 
@@ -29,6 +29,9 @@ Ordered newest merged first, because this is the order used for the streak.
 
 | Merged | # | My attention? | Relation | PR |
 |---|---:|---|---|---|
+| 2026-12-11 | 1447 | — no | — | [#1447 — feat(florestad): trim the log file on startup](https://github.com/getfloresta/Floresta/pull/1447) |
+| 2026-12-11 | 1482 | — no | — | [#1482 — fix(rpc): read only the first line of the cookie file](https://github.com/getfloresta/Floresta/pull/1482) |
+| 2026-12-11 | 1517 | — no | — | [#1517 — test(functional): fix flaky auth slot timing in rpc_auth](https://github.com/getfloresta/Floresta/pull/1517) |
 | 2026-12-07 | 1547 | — no | — | [#1547 — RUSTSEC-2026-0649 and RUSTSEC-2026-0650](https://github.com/getfloresta/Floresta/pull/1547) |
 | 2026-12-07 | 1542 | — no | — | [#1542 — test(wire): initialize protocol_version in the peer metrics fixture](https://github.com/getfloresta/Floresta/pull/1542) |
 | 2026-12-04 | 1069 | — no | — | [#1069 — feat(metrics): add a sample grafana dashboard](https://github.com/getfloresta/Floresta/pull/1069) |
