@@ -1,7 +1,7 @@
 # @bhuvan-somisetty impact report
 
 - Repository: [`getfloresta/Floresta`](https://github.com/getfloresta/Floresta)
-- Generated: 2026-12-12
+- Generated: 2026-12-13
 
 ## Summary
 
@@ -19,6 +19,7 @@ Ordered newest first by PR number.
 
 | # | Status | Relation | PR | Created | Closed / merged |
 |---:|---|---|---|---|---|
+| 1563 | 🟢 open | ✍️ author | [#1563 — fix(wire): remove Banned and NeverTried peers from good_peers_by_service](https://github.com/getfloresta/Floresta/pull/1563) | 2026-12-13 |  |
 | 1453 | ❌ closed | ✍️ author | [#1453 — fix(rpc): handle unconfirmed outputs and include_mempool in gettxout](https://github.com/getfloresta/Floresta/pull/1453) | 2026-11-05 | 2026-11-05 |
 | 1442 | ❌ closed | ✍️ author | [#1442 — fix(electrum): avoid panics on unwrap in rebroadcast and rescan](https://github.com/getfloresta/Floresta/pull/1442) | 2026-10-28 | 2026-10-28 |
 | 1408 | ✅ merged | ✍️ author | [#1408 — fix(electrum): avoid unwrap in listunspent](https://github.com/getfloresta/Floresta/pull/1408) | 2026-10-20 | 2026-10-28 |
