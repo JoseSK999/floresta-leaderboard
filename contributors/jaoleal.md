@@ -1,7 +1,7 @@
 # @jaoleal impact report
 
 - Repository: [`getfloresta/Floresta`](https://github.com/getfloresta/Floresta)
-- Generated: 2026-12-16
+- Generated: 2026-12-17
 
 ## Summary
 
@@ -19,6 +19,9 @@ Ordered newest first by PR number.
 
 | # | Status | Relation | PR | Created | Closed / merged |
 |---:|---|---|---|---|---|
+| 1571 | 🟢 open | 👀 reviewed | [#1571 — docs(rpc): cite Core by function and document auth pitfalls](https://github.com/getfloresta/Floresta/pull/1571) | 2026-12-16 |  |
+| 1565 | 🟢 open | 👀 reviewed | [#1565 — fix(rpc): warn when --no-rpc-cookie-file overrides the config cookie_file](https://github.com/getfloresta/Floresta/pull/1565) | 2026-12-15 |  |
+| 1564 | 🟢 open | 👀 reviewed | [#1564 — fix(rpc): don't echo the rejected --rpc-user value](https://github.com/getfloresta/Floresta/pull/1564) | 2026-12-15 |  |
 | 1548 | 🟢 open | 👀 reviewed | [#1548 — floresta-wire: fail user requests on timeout](https://github.com/getfloresta/Floresta/pull/1548) | 2026-12-08 |  |
 | 1547 | ✅ merged | 👀 reviewed | [#1547 — RUSTSEC-2026-0649 and RUSTSEC-2026-0650](https://github.com/getfloresta/Floresta/pull/1547) | 2026-12-07 | 2026-12-07 |
 | 1543 | 🟢 open | 👀 reviewed | [#1543 — docs: correct the minimum supported Rust version](https://github.com/getfloresta/Floresta/pull/1543) | 2026-12-06 |  |
