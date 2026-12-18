@@ -1,15 +1,15 @@
 # @csgui impact report
 
 - Repository: [`getfloresta/Floresta`](https://github.com/getfloresta/Floresta)
-- Generated: 2026-12-17
+- Generated: 2026-12-18
 
 ## Summary
 
 | Metric | Count |
 |---|---:|
-| ✅ Project merged PRs | 813 |
-| 🎯 Merged PRs with my impact | 124 |
-| 🔥 [Current impact streak](#all-merged-prs) | **5** |
+| ✅ Project merged PRs | 819 |
+| 🎯 Merged PRs with my impact | 125 |
+| 🔥 [Current impact streak](#all-merged-prs) | **0** |
 
 > Streak definition: starting from the newest merged PR, count consecutive merged PRs that were authored or reviewed by me. The streak stops at the first merged PR without my impact.
 
@@ -19,6 +19,7 @@ Ordered newest first by PR number.
 
 | # | Status | Relation | PR | Created | Closed / merged |
 |---:|---|---|---|---|---|
+| 1573 | ✅ merged | ✍️ author | [#1573 — setup curupira-bot governance configuration](https://github.com/getfloresta/Floresta/pull/1573) | 2026-12-17 | 2026-12-17 |
 | 1547 | ✅ merged | ✍️ author | [#1547 — RUSTSEC-2026-0649 and RUSTSEC-2026-0650](https://github.com/getfloresta/Floresta/pull/1547) | 2026-12-07 | 2026-12-07 |
 | 1542 | ✅ merged | 👀 reviewed | [#1542 — test(wire): initialize protocol_version in the peer metrics fixture](https://github.com/getfloresta/Floresta/pull/1542) | 2026-12-05 | 2026-12-07 |
 | 1517 | ✅ merged | 👀 reviewed | [#1517 — test(functional): fix flaky auth slot timing in rpc_auth](https://github.com/getfloresta/Floresta/pull/1517) | 2026-11-26 | 2026-12-11 |
@@ -164,6 +165,12 @@ Ordered newest merged first, because this is the order used for the streak.
 
 | Merged | # | My attention? | Relation | PR |
 |---|---:|---|---|---|
+| 2026-12-17 | 1499 | — no | — | [#1499 — refactor(domain): move node interface into domain](https://github.com/getfloresta/Floresta/pull/1499) |
+| 2026-12-17 | 1473 | — no | — | [#1473 — docs: document interface disable flags](https://github.com/getfloresta/Floresta/pull/1473) |
+| 2026-12-17 | 1573 | ✅ yes | ✍️ author | [#1573 — setup curupira-bot governance configuration](https://github.com/getfloresta/Floresta/pull/1573) |
+| 2026-12-17 | 1571 | — no | — | [#1571 — docs(rpc): cite Core by function and document auth pitfalls](https://github.com/getfloresta/Floresta/pull/1571) |
+| 2026-12-17 | 1565 | — no | — | [#1565 — fix(rpc): warn when --no-rpc-cookie-file overrides the config cookie_file](https://github.com/getfloresta/Floresta/pull/1565) |
+| 2026-12-17 | 1564 | — no | — | [#1564 — fix(rpc): don't echo the rejected --rpc-user value](https://github.com/getfloresta/Floresta/pull/1564) |
 | 2026-12-11 | 1447 | ✅ yes | 👀 reviewed | [#1447 — feat(florestad): trim the log file on startup](https://github.com/getfloresta/Floresta/pull/1447) |
 | 2026-12-11 | 1482 | ✅ yes | 👀 reviewed | [#1482 — fix(rpc): read only the first line of the cookie file](https://github.com/getfloresta/Floresta/pull/1482) |
 | 2026-12-11 | 1517 | ✅ yes | 👀 reviewed | [#1517 — test(functional): fix flaky auth slot timing in rpc_auth](https://github.com/getfloresta/Floresta/pull/1517) |

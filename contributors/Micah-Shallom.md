@@ -1,15 +1,15 @@
 # @Micah-Shallom impact report
 
 - Repository: [`getfloresta/Floresta`](https://github.com/getfloresta/Floresta)
-- Generated: 2026-12-17
+- Generated: 2026-12-18
 
 ## Summary
 
 | Metric | Count |
 |---|---:|
-| ✅ Project merged PRs | 813 |
-| 🎯 Merged PRs with my impact | 34 |
-| 🔥 [Current impact streak](#all-merged-prs) | **3** |
+| ✅ Project merged PRs | 819 |
+| 🎯 Merged PRs with my impact | 38 |
+| 🔥 [Current impact streak](#all-merged-prs) | **1** |
 
 > Streak definition: starting from the newest merged PR, count consecutive merged PRs that were authored or reviewed by me. The streak stops at the first merged PR without my impact.
 
@@ -19,14 +19,14 @@ Ordered newest first by PR number.
 
 | # | Status | Relation | PR | Created | Closed / merged |
 |---:|---|---|---|---|---|
-| 1571 | 🟢 open | ✍️ author | [#1571 — docs(rpc): cite Core by function and document auth pitfalls](https://github.com/getfloresta/Floresta/pull/1571) | 2026-12-16 |  |
-| 1565 | 🟢 open | ✍️ author | [#1565 — fix(rpc): warn when --no-rpc-cookie-file overrides the config cookie_file](https://github.com/getfloresta/Floresta/pull/1565) | 2026-12-15 |  |
-| 1564 | 🟢 open | ✍️ author | [#1564 — fix(rpc): don't echo the rejected --rpc-user value](https://github.com/getfloresta/Floresta/pull/1564) | 2026-12-15 |  |
+| 1571 | ✅ merged | ✍️ author | [#1571 — docs(rpc): cite Core by function and document auth pitfalls](https://github.com/getfloresta/Floresta/pull/1571) | 2026-12-16 | 2026-12-17 |
+| 1565 | ✅ merged | ✍️ author | [#1565 — fix(rpc): warn when --no-rpc-cookie-file overrides the config cookie_file](https://github.com/getfloresta/Floresta/pull/1565) | 2026-12-15 | 2026-12-17 |
+| 1564 | ✅ merged | ✍️ author | [#1564 — fix(rpc): don't echo the rejected --rpc-user value](https://github.com/getfloresta/Floresta/pull/1564) | 2026-12-15 | 2026-12-17 |
 | 1552 | 🟢 open | 👀 reviewed | [#1552 — feat(rpc): add network, addrbind and addrlocal to getpeerinfo](https://github.com/getfloresta/Floresta/pull/1552) | 2026-12-09 |  |
 | 1550 | 🟢 open | 👀 reviewed | [#1550 — fix(wire): don't log an error on the stale tip check when no extra peer is found](https://github.com/getfloresta/Floresta/pull/1550) | 2026-12-09 |  |
 | 1548 | 🟢 open | 👀 reviewed | [#1548 — floresta-wire: fail user requests on timeout](https://github.com/getfloresta/Floresta/pull/1548) | 2026-12-08 |  |
 | 1517 | ✅ merged | ✍️ author | [#1517 — test(functional): fix flaky auth slot timing in rpc_auth](https://github.com/getfloresta/Floresta/pull/1517) | 2026-11-26 | 2026-12-11 |
-| 1499 | 🟢 open | 👀 reviewed | [#1499 — refactor(domain): move node interface into domain](https://github.com/getfloresta/Floresta/pull/1499) | 2026-11-23 |  |
+| 1499 | ✅ merged | 👀 reviewed | [#1499 — refactor(domain): move node interface into domain](https://github.com/getfloresta/Floresta/pull/1499) | 2026-11-23 | 2026-12-17 |
 | 1497 | 🟢 open | 👀 reviewed | [#1497 — fix(rpc): return validated height in getblockcount](https://github.com/getfloresta/Floresta/pull/1497) | 2026-11-23 |  |
 | 1486 | 🟢 open | ✍️ author | [#1486 — fix(chain): reindex on startup when headers outlive the saved height](https://github.com/getfloresta/Floresta/pull/1486) | 2026-11-19 |  |
 | 1482 | ✅ merged | ✍️ author | [#1482 — fix(rpc): read only the first line of the cookie file](https://github.com/getfloresta/Floresta/pull/1482) | 2026-11-18 | 2026-12-11 |
@@ -56,7 +56,7 @@ Ordered newest first by PR number.
 | 1221 | 📝 draft | 👀 reviewed | [#1221 — feat(chain): implement block-based fee estimation](https://github.com/getfloresta/Floresta/pull/1221) | 2026-07-20 | 2026-08-07 |
 | 1220 | ✅ merged | ✍️ author | [#1220 — chain: surface chain-store warnings through getblockchaininfo](https://github.com/getfloresta/Floresta/pull/1220) | 2026-07-19 | 2026-08-27 |
 | 1215 | ❌ closed | ✍️ author | [#1215 — fix(wire): keep IBD active when validation catches up to a stale tip](https://github.com/getfloresta/Floresta/pull/1215) | 2026-07-18 | 2026-11-14 |
-| 1206 | 📝 draft | 👀 reviewed | [#1206 — feat: getchaintips as it is](https://github.com/getfloresta/Floresta/pull/1206) | 2026-07-14 |  |
+| 1206 | 📝 draft | 👀 reviewed | [#1206 — feat(rpc): add getchaintips](https://github.com/getfloresta/Floresta/pull/1206) | 2026-07-14 |  |
 | 1177 | ✅ merged | 👀 reviewed | [#1177 — feat!: dynamically derive alternative tips](https://github.com/getfloresta/Floresta/pull/1177) | 2026-06-30 | 2026-08-26 |
 | 1135 | ✅ merged | 👀 reviewed | [#1135 — Split node logs into separate files](https://github.com/getfloresta/Floresta/pull/1135) | 2026-06-19 | 2026-08-05 |
 | 1133 | 🟢 open | 👀 reviewed | [#1133 — refactor(chain): apply strict error handling in chain_state](https://github.com/getfloresta/Floresta/pull/1133) | 2026-06-16 |  |
@@ -95,6 +95,12 @@ Ordered newest merged first, because this is the order used for the streak.
 
 | Merged | # | My attention? | Relation | PR |
 |---|---:|---|---|---|
+| 2026-12-17 | 1499 | ✅ yes | 👀 reviewed | [#1499 — refactor(domain): move node interface into domain](https://github.com/getfloresta/Floresta/pull/1499) |
+| 2026-12-17 | 1473 | — no | — | [#1473 — docs: document interface disable flags](https://github.com/getfloresta/Floresta/pull/1473) |
+| 2026-12-17 | 1573 | — no | — | [#1573 — setup curupira-bot governance configuration](https://github.com/getfloresta/Floresta/pull/1573) |
+| 2026-12-17 | 1571 | ✅ yes | ✍️ author | [#1571 — docs(rpc): cite Core by function and document auth pitfalls](https://github.com/getfloresta/Floresta/pull/1571) |
+| 2026-12-17 | 1565 | ✅ yes | ✍️ author | [#1565 — fix(rpc): warn when --no-rpc-cookie-file overrides the config cookie_file](https://github.com/getfloresta/Floresta/pull/1565) |
+| 2026-12-17 | 1564 | ✅ yes | ✍️ author | [#1564 — fix(rpc): don't echo the rejected --rpc-user value](https://github.com/getfloresta/Floresta/pull/1564) |
 | 2026-12-11 | 1447 | ✅ yes | ✍️ author | [#1447 — feat(florestad): trim the log file on startup](https://github.com/getfloresta/Floresta/pull/1447) |
 | 2026-12-11 | 1482 | ✅ yes | ✍️ author | [#1482 — fix(rpc): read only the first line of the cookie file](https://github.com/getfloresta/Floresta/pull/1482) |
 | 2026-12-11 | 1517 | ✅ yes | ✍️ author | [#1517 — test(functional): fix flaky auth slot timing in rpc_auth](https://github.com/getfloresta/Floresta/pull/1517) |
