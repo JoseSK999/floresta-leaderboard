@@ -1,7 +1,7 @@
 # @CaptainLevi2k04 impact report
 
 - Repository: [`getfloresta/Floresta`](https://github.com/getfloresta/Floresta)
-- Generated: 2026-12-18
+- Generated: 2026-12-19
 
 ## Summary
 
@@ -20,6 +20,7 @@ Ordered newest first by PR number.
 | # | Status | Relation | PR | Created | Closed / merged |
 |---:|---|---|---|---|---|
 | 1560 | 🟢 open | ✍️ author | [#1560 — fix(watch-only): prevent duplicate UTXO insertion](https://github.com/getfloresta/Floresta/pull/1560) | 2026-12-12 |  |
+| 1552 | 🟢 open | 👀 reviewed | [#1552 — feat(rpc): add network, addrbind and addrlocal to getpeerinfo](https://github.com/getfloresta/Floresta/pull/1552) | 2026-12-09 |  |
 | 1548 | 🟢 open | ✍️ author | [#1548 — floresta-wire: fail user requests on timeout](https://github.com/getfloresta/Floresta/pull/1548) | 2026-12-08 |  |
 | 1372 | ✅ merged | ✍️ author | [#1372 — fix(wire): don't log dropped responders as errors](https://github.com/getfloresta/Floresta/pull/1372) | 2026-10-09 | 2026-11-19 |
 | 1336 | 🟢 open | 👀 reviewed | [#1336 — fix(wire): Don't get stuck during chain selection if one peer is unresponsive](https://github.com/getfloresta/Floresta/pull/1336) | 2026-09-17 |  |

@@ -1,7 +1,7 @@
 # @Micah-Shallom impact report
 
 - Repository: [`getfloresta/Floresta`](https://github.com/getfloresta/Floresta)
-- Generated: 2026-12-18
+- Generated: 2026-12-19
 
 ## Summary
 
@@ -19,6 +19,8 @@ Ordered newest first by PR number.
 
 | # | Status | Relation | PR | Created | Closed / merged |
 |---:|---|---|---|---|---|
+| 1585 | 🟢 open | ✍️ author | [#1585 — docs: move the RPC auth guide out of doc/rpc](https://github.com/getfloresta/Floresta/pull/1585) | 2026-12-18 |  |
+| 1582 | 🟢 open | ✍️ author | [#1582 — test: cover cookie file lookup in floresta-cli and -rpcauth next to a password](https://github.com/getfloresta/Floresta/pull/1582) | 2026-12-18 |  |
 | 1571 | ✅ merged | ✍️ author | [#1571 — docs(rpc): cite Core by function and document auth pitfalls](https://github.com/getfloresta/Floresta/pull/1571) | 2026-12-16 | 2026-12-17 |
 | 1565 | ✅ merged | ✍️ author | [#1565 — fix(rpc): warn when --no-rpc-cookie-file overrides the config cookie_file](https://github.com/getfloresta/Floresta/pull/1565) | 2026-12-15 | 2026-12-17 |
 | 1564 | ✅ merged | ✍️ author | [#1564 — fix(rpc): don't echo the rejected --rpc-user value](https://github.com/getfloresta/Floresta/pull/1564) | 2026-12-15 | 2026-12-17 |

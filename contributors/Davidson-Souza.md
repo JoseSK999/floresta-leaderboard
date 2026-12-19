@@ -1,7 +1,7 @@
 # @Davidson-Souza impact report
 
 - Repository: [`getfloresta/Floresta`](https://github.com/getfloresta/Floresta)
-- Generated: 2026-12-18
+- Generated: 2026-12-19
 
 ## Summary
 
@@ -27,6 +27,10 @@ Ordered newest first by PR number.
 | 1543 | 🟢 open | 👀 reviewed | [#1543 — docs: correct the minimum supported Rust version](https://github.com/getfloresta/Floresta/pull/1543) | 2026-12-06 |  |
 | 1542 | ✅ merged | 👀 reviewed | [#1542 — test(wire): initialize protocol_version in the peer metrics fixture](https://github.com/getfloresta/Floresta/pull/1542) | 2026-12-05 | 2026-12-07 |
 | 1535 | ✅ merged | 👀 reviewed | [#1535 — feat(rpc): add version to getpeerinfo](https://github.com/getfloresta/Floresta/pull/1535) | 2026-12-01 | 2026-12-02 |
+| 1533 | 🟢 open | 👀 reviewed | [#1533 — chore(contrib): add a cargo-mutants feature-matrix script](https://github.com/getfloresta/Floresta/pull/1533) | 2026-11-30 |  |
+| 1527 | 🟢 open | 👀 reviewed | [#1527 — test(watch-only): improve merkle proof mutation coveragea](https://github.com/getfloresta/Floresta/pull/1527) | 2026-11-30 |  |
+| 1526 | 🟢 open | 👀 reviewed | [#1526 — test(watch-only): expand descriptor parsing and derivation coverage](https://github.com/getfloresta/Floresta/pull/1526) | 2026-11-30 |  |
+| 1525 | 🟢 open | 👀 reviewed | [#1525 — fix(watch-only): handle short SLIP-132 key payloads safely](https://github.com/getfloresta/Floresta/pull/1525) | 2026-11-30 |  |
 | 1510 | ✅ merged | 👀 reviewed | [#1510 — chore(deps): replace unmaintained chrono with jiff](https://github.com/getfloresta/Floresta/pull/1510) | 2026-11-23 | 2026-11-24 |
 | 1505 | ✅ merged | 👀 reviewed | [#1505 — docs(chain): drop the stale heights from the get_assume_valid doc](https://github.com/getfloresta/Floresta/pull/1505) | 2026-11-23 | 2026-11-23 |
 | 1504 | ✅ merged | 👀 reviewed | [#1504 — bump crates version for release 0.10.0](https://github.com/getfloresta/Floresta/pull/1504) | 2026-11-23 | 2026-11-23 |
