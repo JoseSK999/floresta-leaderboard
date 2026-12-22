@@ -1,15 +1,15 @@
 # @jaoleal impact report
 
 - Repository: [`getfloresta/Floresta`](https://github.com/getfloresta/Floresta)
-- Generated: 2026-12-21
+- Generated: 2026-12-22
 
 ## Summary
 
 | Metric | Count |
 |---|---:|
-| ✅ Project merged PRs | 819 |
-| 🎯 Merged PRs with my impact | 314 |
-| 🔥 [Current impact streak](#all-merged-prs) | **0** |
+| ✅ Project merged PRs | 820 |
+| 🎯 Merged PRs with my impact | 315 |
+| 🔥 [Current impact streak](#all-merged-prs) | **1** |
 
 > Streak definition: starting from the newest merged PR, count consecutive merged PRs that were authored or reviewed by me. The streak stops at the first merged PR without my impact.
 
@@ -20,6 +20,7 @@ Ordered newest first by PR number.
 | # | Status | Relation | PR | Created | Closed / merged |
 |---:|---|---|---|---|---|
 | 1585 | 🟢 open | 👀 reviewed | [#1585 — docs: move the RPC auth guide out of doc/rpc](https://github.com/getfloresta/Floresta/pull/1585) | 2026-12-18 |  |
+| 1582 | ✅ merged | 👀 reviewed | [#1582 — test: cover cookie file lookup in floresta-cli and -rpcauth next to a password](https://github.com/getfloresta/Floresta/pull/1582) | 2026-12-18 | 2026-12-21 |
 | 1573 | ✅ merged | 👀 reviewed | [#1573 — setup curupira-bot governance configuration](https://github.com/getfloresta/Floresta/pull/1573) | 2026-12-17 | 2026-12-17 |
 | 1571 | ✅ merged | 👀 reviewed | [#1571 — docs(rpc): cite Core by function and document auth pitfalls](https://github.com/getfloresta/Floresta/pull/1571) | 2026-12-16 | 2026-12-17 |
 | 1565 | ✅ merged | 👀 reviewed | [#1565 — fix(rpc): warn when --no-rpc-cookie-file overrides the config cookie_file](https://github.com/getfloresta/Floresta/pull/1565) | 2026-12-15 | 2026-12-17 |
@@ -103,7 +104,7 @@ Ordered newest first by PR number.
 | 1255 | ✅ merged | 👀 reviewed | [#1255 — fix(consensus): detect duplicate-sibling Merkle trees ](https://github.com/getfloresta/Floresta/pull/1255) | 2026-08-08 | 2026-09-01 |
 | 1254 | ✅ merged | 👀 reviewed | [#1254 — fix: check receiving addresses timestamp](https://github.com/getfloresta/Floresta/pull/1254) | 2026-08-07 | 2026-09-10 |
 | 1253 | 📝 draft | 👀 reviewed | [#1253 — feat(chain): block-based fee estimation via the block-subscriber port](https://github.com/getfloresta/Floresta/pull/1253) | 2026-08-07 |  |
-| 1251 | 🟢 open | ✍️ author | [#1251 — fix(rpc): findtxout inconsistencies and tests ](https://github.com/getfloresta/Floresta/pull/1251) | 2026-08-06 |  |
+| 1251 | 🟢 open | ✍️ author | [#1251 — test(rpc): add findtxout tests and fix its fetch error](https://github.com/getfloresta/Floresta/pull/1251) | 2026-08-06 |  |
 | 1250 | ✅ merged | 👀 reviewed | [#1250 — fix(mempool): Avoid panic on empty block template](https://github.com/getfloresta/Floresta/pull/1250) | 2026-08-06 | 2026-08-06 |
 | 1249 | 🟢 open | 👀 reviewed | [#1249 — wire: implement headers pre-sync to guard against disk-fill DoS](https://github.com/getfloresta/Floresta/pull/1249) | 2026-08-06 |  |
 | 1246 | ❌ closed | 👀 reviewed | [#1246 — feat(consensus): enforce BIP68 relative lock-time during block validation](https://github.com/getfloresta/Floresta/pull/1246) | 2026-08-05 | 2026-10-21 |
@@ -118,7 +119,7 @@ Ordered newest first by PR number.
 | 1217 | ✅ merged | 👀 reviewed | [#1217 — chore(deps): bump flake-parts from `0678d89` to `f7c1a2d` in the all group](https://github.com/getfloresta/Floresta/pull/1217) | 2026-07-19 | 2026-07-21 |
 | 1212 | ✅ merged | 👀 reviewed | [#1212 — Update RPC compatibility to Bitcoin Core 31.0](https://github.com/getfloresta/Floresta/pull/1212) | 2026-07-15 | 2026-11-23 |
 | 1210 | ✅ merged | 👀 reviewed | [#1210 — feat(rpc) add Core-style getpeerinfo service fields](https://github.com/getfloresta/Floresta/pull/1210) | 2026-07-15 | 2026-07-17 |
-| 1206 | 📝 draft | ✍️ author | [#1206 — feat(rpc): add getchaintips](https://github.com/getfloresta/Floresta/pull/1206) | 2026-07-14 |  |
+| 1206 | 🟢 open | ✍️ author | [#1206 — feat(rpc): add getchaintips](https://github.com/getfloresta/Floresta/pull/1206) | 2026-07-14 |  |
 | 1197 | ✅ merged | 👀 reviewed | [#1197 — chore: bump rustreexo 0.5.0 -> 0.6.0](https://github.com/getfloresta/Floresta/pull/1197) | 2026-07-08 | 2026-07-09 |
 | 1196 | ✅ merged | 👀 reviewed | [#1196 — Group all dependabot updates in the same PR](https://github.com/getfloresta/Floresta/pull/1196) | 2026-07-08 | 2026-07-08 |
 | 1195 | ✅ merged | 👀 reviewed | [#1195 — docs(rpc): added listdescriptors documentation](https://github.com/getfloresta/Floresta/pull/1195) | 2026-07-07 | 2026-07-08 |
@@ -154,7 +155,7 @@ Ordered newest first by PR number.
 | 1118 | 📝 draft | ✍️ author | [#1118 — feat(rpc): getnodeaddresses](https://github.com/getfloresta/Floresta/pull/1118) | 2026-06-03 |  |
 | 1117 | 📝 draft | ✍️ author | [#1117 — feat: addpeeraddress rpc](https://github.com/getfloresta/Floresta/pull/1117) | 2026-06-03 |  |
 | 1116 | ✅ merged | ✍️ author | [#1116 — refactor(rpc): extract default_network_port helper](https://github.com/getfloresta/Floresta/pull/1116) | 2026-06-03 | 2026-06-05 |
-| 1114 | 📝 draft | ✍️ author | [#1114 — feat: add getaddednodeinfo rpc](https://github.com/getfloresta/Floresta/pull/1114) | 2026-06-02 |  |
+| 1114 | 🟢 open | ✍️ author | [#1114 — feat: add getaddednodeinfo rpc](https://github.com/getfloresta/Floresta/pull/1114) | 2026-06-02 |  |
 | 1113 | ✅ merged | ✍️ author | [#1113 — fix: inconsitencies on gettxoutproof](https://github.com/getfloresta/Floresta/pull/1113) | 2026-06-02 | 2026-07-03 |
 | 1112 | ✅ merged | ✍️ author | [#1112 — fix(rpc): check block header exists before requesting blocks.](https://github.com/getfloresta/Floresta/pull/1112) | 2026-06-02 | 2026-06-02 |
 | 1106 | ✅ merged | 👀 reviewed | [#1106 — fix(chain): reject non-final block transactions](https://github.com/getfloresta/Floresta/pull/1106) | 2026-06-01 | 2026-08-06 |
@@ -165,7 +166,7 @@ Ordered newest first by PR number.
 | 1091 | ✅ merged | 👀 reviewed | [#1091 — Add Electrum coverage and generate_blocks_and_sync helper](https://github.com/getfloresta/Floresta/pull/1091) | 2026-05-26 | 2026-09-09 |
 | 1088 | ✅ merged | 👀 reviewed | [#1088 — feat(node): Add GetCFHeaders to the node handle](https://github.com/getfloresta/Floresta/pull/1088) | 2026-05-26 | 2026-06-15 |
 | 1087 | ✅ merged | 👀 reviewed | [#1087 — fix(electrum): return output index in listunspent tx_pos](https://github.com/getfloresta/Floresta/pull/1087) | 2026-05-26 | 2026-05-26 |
-| 1085 | 📝 draft | ✍️ author | [#1085 — [RPCSAGA] verifyutxochaintipinclusionproof rpc](https://github.com/getfloresta/Floresta/pull/1085) | 2026-05-25 |  |
+| 1085 | 🟢 open | ✍️ author | [#1085 — [RPCSAGA] verifyutxochaintipinclusionproof rpc](https://github.com/getfloresta/Floresta/pull/1085) | 2026-05-25 |  |
 | 1080 | ✅ merged | 👀 reviewed | [#1080 — rpc/cli: use `PathBuf`](https://github.com/getfloresta/Floresta/pull/1080) | 2026-05-22 | 2026-05-26 |
 | 1078 | ✅ merged | 👀 reviewed | [#1078 — docs: Reword, clarify, format contributing.md](https://github.com/getfloresta/Floresta/pull/1078) | 2026-05-20 | 2026-05-25 |
 | 1075 | ✅ merged | 👀 reviewed | [#1075 — refactor(floresta-chain): apply strict error handling in flat_chain_store](https://github.com/getfloresta/Floresta/pull/1075) | 2026-05-19 | 2026-11-20 |
@@ -422,6 +423,7 @@ Ordered newest merged first, because this is the order used for the streak.
 
 | Merged | # | My attention? | Relation | PR |
 |---|---:|---|---|---|
+| 2026-12-21 | 1582 | ✅ yes | 👀 reviewed | [#1582 — test: cover cookie file lookup in floresta-cli and -rpcauth next to a password](https://github.com/getfloresta/Floresta/pull/1582) |
 | 2026-12-17 | 1499 | — no | — | [#1499 — refactor(domain): move node interface into domain](https://github.com/getfloresta/Floresta/pull/1499) |
 | 2026-12-17 | 1473 | ✅ yes | 👀 reviewed | [#1473 — docs: document interface disable flags](https://github.com/getfloresta/Floresta/pull/1473) |
 | 2026-12-17 | 1573 | ✅ yes | 👀 reviewed | [#1573 — setup curupira-bot governance configuration](https://github.com/getfloresta/Floresta/pull/1573) |

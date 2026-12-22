@@ -1,13 +1,13 @@
 # @Husteem impact report
 
 - Repository: [`getfloresta/Floresta`](https://github.com/getfloresta/Floresta)
-- Generated: 2026-12-21
+- Generated: 2026-12-22
 
 ## Summary
 
 | Metric | Count |
 |---|---:|
-| ✅ Project merged PRs | 819 |
+| ✅ Project merged PRs | 820 |
 | 🎯 Merged PRs with my impact | 9 |
 | 🔥 [Current impact streak](#all-merged-prs) | **0** |
 
@@ -23,7 +23,7 @@ Ordered newest first by PR number.
 | 1301 | ✅ merged | 👀 reviewed | [#1301 — feat(florestad): add flags to disable RPC, Electrum, and ZMQ servers](https://github.com/getfloresta/Floresta/pull/1301) | 2026-09-02 | 2026-11-13 |
 | 1293 | ✅ merged | 👀 reviewed | [#1293 — fix(filters): start iterating at the requested height](https://github.com/getfloresta/Floresta/pull/1293) | 2026-08-30 | 2026-10-19 |
 | 1253 | 📝 draft | 👀 reviewed | [#1253 — feat(chain): block-based fee estimation via the block-subscriber port](https://github.com/getfloresta/Floresta/pull/1253) | 2026-08-07 |  |
-| 1251 | 🟢 open | 👀 reviewed | [#1251 — fix(rpc): findtxout inconsistencies and tests ](https://github.com/getfloresta/Floresta/pull/1251) | 2026-08-06 |  |
+| 1251 | 🟢 open | 👀 reviewed | [#1251 — test(rpc): add findtxout tests and fix its fetch error](https://github.com/getfloresta/Floresta/pull/1251) | 2026-08-06 |  |
 | 1247 | 📝 draft | ✍️ author | [#1247 — docs(rpc): add findtxout endpoint documentation](https://github.com/getfloresta/Floresta/pull/1247) | 2026-08-05 |  |
 | 1232 | ❌ closed | ✍️ author | [#1232 — feat(node): made flat_chain_store capacities configurable](https://github.com/getfloresta/Floresta/pull/1232) | 2026-07-27 | 2026-08-05 |
 | 1204 | ✅ merged | ✍️ author | [#1204 — docs(rpc): wired gettxout documentation](https://github.com/getfloresta/Floresta/pull/1204) | 2026-07-13 | 2026-07-13 |
@@ -40,6 +40,7 @@ Ordered newest merged first, because this is the order used for the streak.
 
 | Merged | # | My attention? | Relation | PR |
 |---|---:|---|---|---|
+| 2026-12-21 | 1582 | — no | — | [#1582 — test: cover cookie file lookup in floresta-cli and -rpcauth next to a password](https://github.com/getfloresta/Floresta/pull/1582) |
 | 2026-12-17 | 1499 | — no | — | [#1499 — refactor(domain): move node interface into domain](https://github.com/getfloresta/Floresta/pull/1499) |
 | 2026-12-17 | 1473 | — no | — | [#1473 — docs: document interface disable flags](https://github.com/getfloresta/Floresta/pull/1473) |
 | 2026-12-17 | 1573 | — no | — | [#1573 — setup curupira-bot governance configuration](https://github.com/getfloresta/Floresta/pull/1573) |
