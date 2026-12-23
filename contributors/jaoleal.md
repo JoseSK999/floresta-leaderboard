@@ -1,7 +1,7 @@
 # @jaoleal impact report
 
 - Repository: [`getfloresta/Floresta`](https://github.com/getfloresta/Floresta)
-- Generated: 2026-12-22
+- Generated: 2026-12-23
 
 ## Summary
 
@@ -19,6 +19,7 @@ Ordered newest first by PR number.
 
 | # | Status | Relation | PR | Created | Closed / merged |
 |---:|---|---|---|---|---|
+| 1592 | 📝 draft | ✍️ author | [#1592 — test(rpc): add a unit test harness for the json_rpc server](https://github.com/getfloresta/Floresta/pull/1592) | 2026-12-22 |  |
 | 1585 | 🟢 open | 👀 reviewed | [#1585 — docs: move the RPC auth guide out of doc/rpc](https://github.com/getfloresta/Floresta/pull/1585) | 2026-12-18 |  |
 | 1582 | ✅ merged | 👀 reviewed | [#1582 — test: cover cookie file lookup in floresta-cli and -rpcauth next to a password](https://github.com/getfloresta/Floresta/pull/1582) | 2026-12-18 | 2026-12-21 |
 | 1573 | ✅ merged | 👀 reviewed | [#1573 — setup curupira-bot governance configuration](https://github.com/getfloresta/Floresta/pull/1573) | 2026-12-17 | 2026-12-17 |
