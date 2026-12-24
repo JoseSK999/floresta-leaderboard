@@ -1,15 +1,15 @@
 # @Micah-Shallom impact report
 
 - Repository: [`getfloresta/Floresta`](https://github.com/getfloresta/Floresta)
-- Generated: 2026-12-23
+- Generated: 2026-12-24
 
 ## Summary
 
 | Metric | Count |
 |---|---:|
-| ✅ Project merged PRs | 820 |
+| ✅ Project merged PRs | 821 |
 | 🎯 Merged PRs with my impact | 39 |
-| 🔥 [Current impact streak](#all-merged-prs) | **2** |
+| 🔥 [Current impact streak](#all-merged-prs) | **0** |
 
 > Streak definition: starting from the newest merged PR, count consecutive merged PRs that were authored or reviewed by me. The streak stops at the first merged PR without my impact.
 
@@ -64,7 +64,7 @@ Ordered newest first by PR number.
 | 1133 | 🟢 open | 👀 reviewed | [#1133 — refactor(chain): apply strict error handling in chain_state](https://github.com/getfloresta/Floresta/pull/1133) | 2026-06-16 |  |
 | 1128 | ✅ merged | ✍️ author | [#1128 — fix(electrum): detect TLS handshake on plaintext port](https://github.com/getfloresta/Floresta/pull/1128) | 2026-06-12 | 2026-06-17 |
 | 1118 | 📝 draft | 👀 reviewed | [#1118 — feat(rpc): getnodeaddresses](https://github.com/getfloresta/Floresta/pull/1118) | 2026-06-03 |  |
-| 1117 | 📝 draft | 👀 reviewed | [#1117 — feat: addpeeraddress rpc](https://github.com/getfloresta/Floresta/pull/1117) | 2026-06-03 |  |
+| 1117 | 🟢 open | 👀 reviewed | [#1117 — feat: addpeeraddress rpc](https://github.com/getfloresta/Floresta/pull/1117) | 2026-06-03 |  |
 | 1114 | 🟢 open | 👀 reviewed | [#1114 — feat: add getaddednodeinfo rpc](https://github.com/getfloresta/Floresta/pull/1114) | 2026-06-02 |  |
 | 1105 | ✅ merged | ✍️ author | [#1105 — feat(rpc): implement JSON-RPC authentication](https://github.com/getfloresta/Floresta/pull/1105) | 2026-06-01 | 2026-11-17 |
 | 1085 | 🟢 open | 👀 reviewed | [#1085 — [RPCSAGA] verifyutxochaintipinclusionproof rpc](https://github.com/getfloresta/Floresta/pull/1085) | 2026-05-25 |  |
@@ -97,6 +97,7 @@ Ordered newest merged first, because this is the order used for the streak.
 
 | Merged | # | My attention? | Relation | PR |
 |---|---:|---|---|---|
+| 2026-12-23 | 1543 | — no | — | [#1543 — docs: correct the minimum supported Rust version](https://github.com/getfloresta/Floresta/pull/1543) |
 | 2026-12-21 | 1582 | ✅ yes | ✍️ author | [#1582 — test: cover cookie file lookup in floresta-cli and -rpcauth next to a password](https://github.com/getfloresta/Floresta/pull/1582) |
 | 2026-12-17 | 1499 | ✅ yes | 👀 reviewed | [#1499 — refactor(domain): move node interface into domain](https://github.com/getfloresta/Floresta/pull/1499) |
 | 2026-12-17 | 1473 | — no | — | [#1473 — docs: document interface disable flags](https://github.com/getfloresta/Floresta/pull/1473) |

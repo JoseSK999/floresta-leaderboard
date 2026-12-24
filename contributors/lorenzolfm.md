@@ -1,13 +1,13 @@
 # @lorenzolfm impact report
 
 - Repository: [`getfloresta/Floresta`](https://github.com/getfloresta/Floresta)
-- Generated: 2026-12-23
+- Generated: 2026-12-24
 
 ## Summary
 
 | Metric | Count |
 |---|---:|
-| ✅ Project merged PRs | 820 |
+| ✅ Project merged PRs | 821 |
 | 🎯 Merged PRs with my impact | 61 |
 | 🔥 [Current impact streak](#all-merged-prs) | **0** |
 
@@ -19,6 +19,7 @@ Ordered newest first by PR number.
 
 | # | Status | Relation | PR | Created | Closed / merged |
 |---:|---|---|---|---|---|
+| 1595 | ❌ closed | ✍️ author | [#1595 — fix(wire): only ask for more headers after a full batch](https://github.com/getfloresta/Floresta/pull/1595) | 2026-12-23 | 2026-12-23 |
 | 1458 | ✅ merged | ✍️ author | [#1458 — chore(chain,wire): lower three per-message debug logs to trace](https://github.com/getfloresta/Floresta/pull/1458) | 2026-11-10 | 2026-11-20 |
 | 1457 | ✅ merged | 👀 reviewed | [#1457 — update CONTRIBUTING.md](https://github.com/getfloresta/Floresta/pull/1457) | 2026-11-09 | 2026-11-11 |
 | 1450 | ✅ merged | 👀 reviewed | [#1450 — refactor(wire): serialize ConnectionKind via as_str](https://github.com/getfloresta/Floresta/pull/1450) | 2026-11-04 | 2026-11-19 |
@@ -93,6 +94,7 @@ Ordered newest merged first, because this is the order used for the streak.
 
 | Merged | # | My attention? | Relation | PR |
 |---|---:|---|---|---|
+| 2026-12-23 | 1543 | — no | — | [#1543 — docs: correct the minimum supported Rust version](https://github.com/getfloresta/Floresta/pull/1543) |
 | 2026-12-21 | 1582 | — no | — | [#1582 — test: cover cookie file lookup in floresta-cli and -rpcauth next to a password](https://github.com/getfloresta/Floresta/pull/1582) |
 | 2026-12-17 | 1499 | — no | — | [#1499 — refactor(domain): move node interface into domain](https://github.com/getfloresta/Floresta/pull/1499) |
 | 2026-12-17 | 1473 | — no | — | [#1473 — docs: document interface disable flags](https://github.com/getfloresta/Floresta/pull/1473) |

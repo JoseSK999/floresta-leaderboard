@@ -1,13 +1,13 @@
 # @csgui impact report
 
 - Repository: [`getfloresta/Floresta`](https://github.com/getfloresta/Floresta)
-- Generated: 2026-12-23
+- Generated: 2026-12-24
 
 ## Summary
 
 | Metric | Count |
 |---|---:|
-| ✅ Project merged PRs | 820 |
+| ✅ Project merged PRs | 821 |
 | 🎯 Merged PRs with my impact | 125 |
 | 🔥 [Current impact streak](#all-merged-prs) | **0** |
 
@@ -19,6 +19,7 @@ Ordered newest first by PR number.
 
 | # | Status | Relation | PR | Created | Closed / merged |
 |---:|---|---|---|---|---|
+| 1601 | 📝 draft | ✍️ author | [#1601 —  enforce block header timestamp consensus rules](https://github.com/getfloresta/Floresta/pull/1601) | 2026-12-23 |  |
 | 1573 | ✅ merged | ✍️ author | [#1573 — setup curupira-bot governance configuration](https://github.com/getfloresta/Floresta/pull/1573) | 2026-12-17 | 2026-12-17 |
 | 1547 | ✅ merged | ✍️ author | [#1547 — RUSTSEC-2026-0649 and RUSTSEC-2026-0650](https://github.com/getfloresta/Floresta/pull/1547) | 2026-12-07 | 2026-12-07 |
 | 1542 | ✅ merged | 👀 reviewed | [#1542 — test(wire): initialize protocol_version in the peer metrics fixture](https://github.com/getfloresta/Floresta/pull/1542) | 2026-12-05 | 2026-12-07 |
@@ -165,6 +166,7 @@ Ordered newest merged first, because this is the order used for the streak.
 
 | Merged | # | My attention? | Relation | PR |
 |---|---:|---|---|---|
+| 2026-12-23 | 1543 | — no | — | [#1543 — docs: correct the minimum supported Rust version](https://github.com/getfloresta/Floresta/pull/1543) |
 | 2026-12-21 | 1582 | — no | — | [#1582 — test: cover cookie file lookup in floresta-cli and -rpcauth next to a password](https://github.com/getfloresta/Floresta/pull/1582) |
 | 2026-12-17 | 1499 | — no | — | [#1499 — refactor(domain): move node interface into domain](https://github.com/getfloresta/Floresta/pull/1499) |
 | 2026-12-17 | 1473 | — no | — | [#1473 — docs: document interface disable flags](https://github.com/getfloresta/Floresta/pull/1473) |
