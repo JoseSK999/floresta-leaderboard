@@ -1,7 +1,7 @@
 # @douglaz impact report
 
 - Repository: [`getfloresta/Floresta`](https://github.com/getfloresta/Floresta)
-- Generated: 2026-12-25
+- Generated: 2026-12-26
 
 ## Summary
 
@@ -19,6 +19,7 @@ Ordered newest first by PR number.
 
 | # | Status | Relation | PR | Created | Closed / merged |
 |---:|---|---|---|---|---|
+| 1604 | 📝 draft | ✍️ author | [#1604 — fix(chain): allow reorgs from genesis and with a full fork header file](https://github.com/getfloresta/Floresta/pull/1604) | 2026-12-25 | 2026-12-25 |
 | 30 | ✅ merged | ✍️ author | [#30 — Added support for output descriptors](https://github.com/getfloresta/Floresta/pull/30) | 2023-03-30 | 2023-03-31 |
 | 26 | ✅ merged | 👀 reviewed | [#26 — Fix/small docs fixups](https://github.com/getfloresta/Floresta/pull/26) | 2023-03-23 | 2023-04-18 |
 
