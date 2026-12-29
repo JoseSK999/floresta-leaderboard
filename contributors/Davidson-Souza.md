@@ -1,15 +1,15 @@
 # @Davidson-Souza impact report
 
 - Repository: [`getfloresta/Floresta`](https://github.com/getfloresta/Floresta)
-- Generated: 2026-12-28
+- Generated: 2026-12-29
 
 ## Summary
 
 | Metric | Count |
 |---|---:|
-| ✅ Project merged PRs | 821 |
-| 🎯 Merged PRs with my impact | 712 |
-| 🔥 [Current impact streak](#all-merged-prs) | **3** |
+| ✅ Project merged PRs | 822 |
+| 🎯 Merged PRs with my impact | 713 |
+| 🔥 [Current impact streak](#all-merged-prs) | **4** |
 
 > Streak definition: starting from the newest merged PR, count consecutive merged PRs that were authored or reviewed by me. The streak stops at the first merged PR without my impact.
 
@@ -19,8 +19,9 @@ Ordered newest first by PR number.
 
 | # | Status | Relation | PR | Created | Closed / merged |
 |---:|---|---|---|---|---|
+| 1598 | 🟢 open | 👀 reviewed | [#1598 — Add `setup-rbmt` CI action](https://github.com/getfloresta/Floresta/pull/1598) | 2026-12-23 |  |
 | 1597 | 📝 draft | ✍️ author | [#1597 — fix(p2p): wait for bridge invs before requesting fresh proofs](https://github.com/getfloresta/Floresta/pull/1597) | 2026-12-23 |  |
-| 1585 | 🟢 open | 👀 reviewed | [#1585 — docs: move the RPC auth guide out of doc/rpc](https://github.com/getfloresta/Floresta/pull/1585) | 2026-12-18 |  |
+| 1585 | ✅ merged | 👀 reviewed | [#1585 — docs: move the RPC auth guide out of doc/rpc](https://github.com/getfloresta/Floresta/pull/1585) | 2026-12-18 | 2026-12-28 |
 | 1582 | ✅ merged | 👀 reviewed | [#1582 — test: cover cookie file lookup in floresta-cli and -rpcauth next to a password](https://github.com/getfloresta/Floresta/pull/1582) | 2026-12-18 | 2026-12-21 |
 | 1574 | 📝 draft | ✍️ author | [#1574 — feat: rework our address manager](https://github.com/getfloresta/Floresta/pull/1574) | 2026-12-17 |  |
 | 1573 | ✅ merged | 👀 reviewed | [#1573 — setup curupira-bot governance configuration](https://github.com/getfloresta/Floresta/pull/1573) | 2026-12-17 | 2026-12-17 |
@@ -818,6 +819,7 @@ Ordered newest merged first, because this is the order used for the streak.
 
 | Merged | # | My attention? | Relation | PR |
 |---|---:|---|---|---|
+| 2026-12-28 | 1585 | ✅ yes | 👀 reviewed | [#1585 — docs: move the RPC auth guide out of doc/rpc](https://github.com/getfloresta/Floresta/pull/1585) |
 | 2026-12-23 | 1543 | ✅ yes | 👀 reviewed | [#1543 — docs: correct the minimum supported Rust version](https://github.com/getfloresta/Floresta/pull/1543) |
 | 2026-12-21 | 1582 | ✅ yes | 👀 reviewed | [#1582 — test: cover cookie file lookup in floresta-cli and -rpcauth next to a password](https://github.com/getfloresta/Floresta/pull/1582) |
 | 2026-12-17 | 1499 | ✅ yes | ✍️ author | [#1499 — refactor(domain): move node interface into domain](https://github.com/getfloresta/Floresta/pull/1499) |
