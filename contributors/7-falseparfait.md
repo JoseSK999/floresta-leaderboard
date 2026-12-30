@@ -1,7 +1,7 @@
 # @7-falseparfait impact report
 
 - Repository: [`getfloresta/Floresta`](https://github.com/getfloresta/Floresta)
-- Generated: 2026-12-29
+- Generated: 2026-12-30
 
 ## Summary
 
