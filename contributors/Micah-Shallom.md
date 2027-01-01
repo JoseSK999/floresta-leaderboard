@@ -1,7 +1,7 @@
 # @Micah-Shallom impact report
 
 - Repository: [`getfloresta/Floresta`](https://github.com/getfloresta/Floresta)
-- Generated: 2026-12-31
+- Generated: 2027-01-01
 
 ## Summary
 
@@ -24,6 +24,7 @@ Ordered newest first by PR number.
 | 1571 | ✅ merged | ✍️ author | [#1571 — docs(rpc): cite Core by function and document auth pitfalls](https://github.com/getfloresta/Floresta/pull/1571) | 2026-12-16 | 2026-12-17 |
 | 1565 | ✅ merged | ✍️ author | [#1565 — fix(rpc): warn when --no-rpc-cookie-file overrides the config cookie_file](https://github.com/getfloresta/Floresta/pull/1565) | 2026-12-15 | 2026-12-17 |
 | 1564 | ✅ merged | ✍️ author | [#1564 — fix(rpc): don't echo the rejected --rpc-user value](https://github.com/getfloresta/Floresta/pull/1564) | 2026-12-15 | 2026-12-17 |
+| 1563 | 🟢 open | 👀 reviewed | [#1563 — fix(wire): remove Banned and NeverTried peers from good_peers_by_service](https://github.com/getfloresta/Floresta/pull/1563) | 2026-12-13 |  |
 | 1552 | 🟢 open | 👀 reviewed | [#1552 — feat(rpc): add network, addrbind and addrlocal to getpeerinfo](https://github.com/getfloresta/Floresta/pull/1552) | 2026-12-09 |  |
 | 1550 | 🟢 open | 👀 reviewed | [#1550 — fix(wire): don't log an error on the stale tip check when no extra peer is found](https://github.com/getfloresta/Floresta/pull/1550) | 2026-12-09 |  |
 | 1548 | 🟢 open | 👀 reviewed | [#1548 — floresta-wire: fail user requests on timeout](https://github.com/getfloresta/Floresta/pull/1548) | 2026-12-08 |  |
