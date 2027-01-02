@@ -1,7 +1,7 @@
 # @CapThunder19 impact report
 
 - Repository: [`getfloresta/Floresta`](https://github.com/getfloresta/Floresta)
-- Generated: 2027-01-01
+- Generated: 2027-01-02
 
 ## Summary
 
@@ -19,6 +19,7 @@ Ordered newest first by PR number.
 
 | # | Status | Relation | PR | Created | Closed / merged |
 |---:|---|---|---|---|---|
+| 1609 | ❌ closed | ✍️ author | [#1609 — fix(electrum): give plain and TLS clients unique IDs](https://github.com/getfloresta/Floresta/pull/1609) | 2027-01-01 | 2027-01-01 |
 | 1497 | 🟢 open | ✍️ author | [#1497 — fix(rpc): return validated height in getblockcount](https://github.com/getfloresta/Floresta/pull/1497) | 2026-11-23 |  |
 | 1293 | ✅ merged | ✍️ author | [#1293 — fix(filters): start iterating at the requested height](https://github.com/getfloresta/Floresta/pull/1293) | 2026-08-30 | 2026-10-19 |
 | 1259 | ✅ merged | ✍️ author | [#1259 — fix(rpc): addnode now reports failures instead of always returning su…](https://github.com/getfloresta/Floresta/pull/1259) | 2026-08-10 | 2026-08-21 |
